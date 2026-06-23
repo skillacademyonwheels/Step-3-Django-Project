@@ -1,0 +1,35 @@
+*{
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+nav {
+    margin: 20px 0;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 0.8em;
+}
+.nav-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.footer-container {
+    margin-top: 20px;
+    font-size: 0.8em;
+}
